@@ -33,6 +33,29 @@
 .ez-local .elementor-toggle-item:nth-child(4){--ic:var(--i4)}
 .ez-local.ez-rows .elementor-toggle-title{color:#fff}
 .ez-local.ez-rows .elementor-tab-content{color:var(--e-global-color-e2f0a0b)}
+/* service categories */
+.ez-cats{--n:4}
+.ez-cats .elementor-toggle-item:nth-child(1){--ic:var(--i1)}
+.ez-cats .elementor-toggle-item:nth-child(2){--ic:var(--i2)}
+.ez-cats .elementor-toggle-item:nth-child(3){--ic:var(--i3)}
+.ez-cats .elementor-toggle-item:nth-child(4){--ic:var(--i4)}
+.ez-cats .elementor-toggle-item:nth-child(5){--ic:var(--i5)}
+.ez-cats .elementor-toggle-item:nth-child(6){--ic:var(--i6)}
+.ez-cats .elementor-toggle-item:nth-child(7){--ic:var(--i7)}
+.ez-cats .elementor-toggle-item:nth-child(8){--ic:var(--i8)}
+.ez-cats.ez-rows .elementor-toggle{gap:16px}
+.ez-cats.ez-rows .elementor-toggle-item{background:#fff;border:1px solid var(--e-global-color-e2f0a08)}
+.ez-cats.ez-rows .elementor-tab-title{position:relative;min-height:106px;padding:16px 20px;background:var(--e-global-color-e2f0a04);border-bottom:1px solid var(--e-global-color-e2f0a07)}
+.ez-cats.ez-rows .elementor-tab-title::before{content:"";flex:none;box-sizing:border-box;width:48px;height:48px;background:#fff;border:1px solid var(--e-global-color-e2f0a08)}
+.ez-cats.ez-rows .elementor-tab-title::after{content:"";position:absolute;left:27px;top:50%;width:34px;height:34px;margin-top:-17px;background:var(--e-global-color-713c555);-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.ez-cats small{display:block;margin-top:2px;color:var(--e-global-color-e2f0a06);font:400 13px/1.6 var(--e-global-typography-text-font-family)}
+.ez-cats.ez-rows .elementor-tab-content{padding:6px 20px 28px}
+.ez-cats ul{list-style:none;margin:0;padding:0}
+.ez-cats li+li{border-top:1px solid var(--e-global-color-e2f0a07)}
+.ez-cats.ez-rows .elementor-tab-content a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;color:var(--e-global-color-e2f0a05);font-size:15.5px;text-decoration:none}
+.ez-cats.ez-rows .elementor-tab-content a:hover{color:var(--e-global-color-e2f0a03)}
+.ez-cats li a::after{content:"\203A";color:var(--e-global-color-e2f0a06);font-size:20px;line-height:1}
+.ez-cats strong{color:var(--e-global-color-accent);font-weight:600}
 /* city "why" cards */
 .ez-why.ez-rows .elementor-toggle{gap:18px}
 .ez-why.ez-rows .elementor-toggle-item{background:var(--e-global-color-e2f0a09);border-left:3px solid var(--e-global-color-primary);padding:22px}
@@ -48,7 +71,7 @@
 .ez-local.ez-rows .elementor-tab-content,.ez-why.ez-rows .elementor-tab-content{margin-top:8px}
 .ez-more.ez-more .elementor-tab-title{display:none}
 }
-@media(max-width:1024px){.ez-n3{--n:2}}
+@media(max-width:1024px){.ez-n3,.ez-cats{--n:2}}
 @media(max-width:767px){
 .ez-rows.ez-rows .elementor-toggle{grid-template-columns:minmax(0,1fr);gap:8px}
 .ez-rows.ez-rows .elementor-toggle-item{padding:0}
@@ -59,6 +82,9 @@
 .ez-signs.ez-rows .elementor-tab-content{padding:0 40px 12px 28px}
 .ez-checks.ez-rows .elementor-tab-content{padding-left:58px}
 .ez-local.ez-rows .elementor-tab-title::after{left:23px;top:50%;margin-top:-12px}
+.ez-cats.ez-rows .elementor-tab-title{min-height:0;padding:12px 14px}
+.ez-cats.ez-rows .elementor-tab-title::after{left:21px}
+.ez-cats.ez-rows .elementor-tab-content{padding:4px 14px 6px}
 .ez-why.ez-rows .elementor-toggle-item{background:#fff;border:1px solid var(--e-global-color-e2f0a07);border-left:4px solid var(--e-global-color-primary)}
 }
 /* cards on desktop, real tabs on phones */
