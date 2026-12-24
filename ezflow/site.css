@@ -54,11 +54,13 @@
 .ez-cats li+li{border-top:1px solid var(--e-global-color-e2f0a07)}
 .ez-cats.ez-rows .elementor-tab-content a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;color:var(--e-global-color-e2f0a05);font-size:15.5px;text-decoration:none}
 .ez-cats.ez-rows .elementor-tab-content a:hover{color:var(--e-global-color-e2f0a03)}
-.ez-cats li a::after{content:"\203A";color:var(--e-global-color-e2f0a06);font-size:20px;line-height:1}
+.ez-cats li a::after{content:"›";color:var(--e-global-color-e2f0a06);font-size:20px;line-height:1}
 .ez-cats strong{color:var(--e-global-color-accent);font-weight:600}
 /* city "why" cards */
 .ez-why.ez-rows .elementor-toggle{gap:18px}
 .ez-why.ez-rows .elementor-toggle-item{background:var(--e-global-color-e2f0a09);border-left:3px solid var(--e-global-color-primary);padding:22px}
+
+.ez-why .elementor-toggle-item:last-child:nth-child(odd){grid-column:1/-1}
 .ez-why.ez-rows .elementor-tab-content{color:var(--e-global-color-e2f0a05)}
 @media(min-width:768px){
 .ez-rows.ez-rows .elementor-tab-content,.ez-more.ez-more .elementor-tab-content{display:block!important}
@@ -117,6 +119,13 @@
 .ez-cards.ez-cards .elementor-tabs .elementor-tab-content{padding:18px 18px 20px;border-width:0 1px 1px;font-size:15px}
 .ez-cards.ez-cards ul{gap:4px}
 }
+/* rich text with lists and links */
+.ez-text p,.ez-why .elementor-tab-content p{margin:0}
+.ez-text p+p,.ez-text ul+p{margin-top:14px}
+.ez-text ul,.ez-why ul{list-style:none;margin:14px 0 0;padding:0}
+.ez-text li,.ez-why li{position:relative;margin:0 0 8px;padding-left:30px}
+.ez-text li::before,.ez-why li::before{content:"";position:absolute;left:3px;top:8px;width:11px;height:6px;border:solid var(--e-global-color-e2f0a03);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.ez-text a,.ez-why .elementor-tab-content a,.elementor-widget-accordion .elementor-tab-content a{color:var(--e-global-color-accent);text-decoration:underline}
 /* "Read more": plain text on desktop, button under the text on phones */
 .ez-more.ez-more .elementor-tab-content{padding:0;border:0;background:none;color:var(--e-global-color-e2f0a05);font:var(--e-global-typography-text-font-weight) var(--e-global-typography-text-font-size)/1.7 var(--e-global-typography-text-font-family)}
 .ez-more.ez-more .elementor-tab-content p{max-width:46em;margin:0 0 14px}
