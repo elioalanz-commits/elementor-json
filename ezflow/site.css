@@ -62,7 +62,7 @@
 .ez-why.ez-rows .elementor-toggle-item{background:#fff;border:1px solid var(--e-global-color-e2f0a07);border-left:4px solid var(--e-global-color-primary)}
 }
 /* cards on desktop, real tabs on phones */
-.ez-cards.ez-cards .elementor-tabs .elementor-tabs{display:block;text-align:start}
+.ez-cards.ez-cards .elementor-tabs{display:block;text-align:start}
 .ez-cards.ez-cards .elementor-tabs .elementor-tab-title,.ez-cards.ez-cards .elementor-tabs .elementor-tab-content,.ez-cards.ez-cards .elementor-tabs .elementor-tabs-content-wrapper{border-width:0;border-style:solid;border-color:var(--e-global-color-e2f0a07)}
 .ez-cards.ez-cards .elementor-tabs .elementor-tab-title::before,.ez-cards.ez-cards .elementor-tabs .elementor-tab-title::after{display:none}
 .ez-cards.ez-cards .elementor-tabs .elementor-tab-content{background:#fff;color:var(--e-global-color-e2f0a05);font:var(--e-global-typography-text-font-weight) var(--e-global-typography-text-font-size)/var(--e-global-typography-text-line-height) var(--e-global-typography-text-font-family)}
