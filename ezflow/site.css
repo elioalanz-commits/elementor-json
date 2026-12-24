@@ -1,0 +1,27 @@
+/* EZ Flow: phone behaviour for .ez-tap rows, .ez-tabs, .ez-clip and .ez-more. Active only with html.ez-js, so the editor always shows everything. */
+.ez-tabbar,.ez-morebtn{display:none}
+@media(max-width:767px){
+.ez-js .ez-tap{cursor:pointer;position:relative}
+.ez-js .ez-tap:not(.open) .elementor-icon-box-description,.ez-js .ez-tap:not(.open) .elementor-widget-text-editor{display:none}
+.ez-js .ez-tap .elementor-icon-box-wrapper{padding-right:44px}
+.ez-js .ez-tap.e-con{padding:12px 52px 12px 12px;align-items:center}
+.ez-js .ez-tap.e-con.open{align-items:flex-start}
+.ez-js .ez-tap.e-con .elementor-widget-heading{margin-top:0;margin-bottom:0}
+.ez-js .ez-tap::after{content:"+";position:absolute;right:12px;top:50%;margin-top:-14px;width:28px;height:28px;box-sizing:border-box;border:1px solid var(--e-global-color-e2f0a07);background:#fff;color:var(--e-global-color-accent);font:700 16px/26px var(--e-global-typography-text-font-family);text-align:center}
+.ez-js .elementor-widget-icon-box.ez-tap::after{right:0}
+.ez-js .ez-tap.open::after{content:"\2212";top:12px;margin-top:0;background:var(--e-global-color-accent);border-color:var(--e-global-color-accent);color:#fff}
+.ez-js .ez-tap:focus-visible,.ez-js .ez-tabbar button:focus-visible,.ez-js .ez-morebtn:focus-visible{outline:3px solid var(--e-global-color-713c555);outline-offset:2px}
+.ez-js .ez-tile.ez-tap{flex-flow:row wrap;column-gap:12px}
+.ez-js .ez-tile>.elementor-widget-icon{margin-bottom:0}
+.ez-js .ez-tile>.elementor-widget-heading{flex:1}
+.ez-js .ez-tile>.elementor-widget-text-editor{width:100%;margin-top:6px}
+.ez-js .ez-tabbar{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;width:100%;border:2px solid var(--e-global-color-accent)}
+.ez-js .ez-tabbar button{min-height:48px;padding:6px 8px;border:0;border-radius:0;background:#fff;color:var(--e-global-color-accent);font:600 14.5px/1.25 var(--e-global-typography-primary-font-family);white-space:normal}
+.ez-js .ez-tabbar button[aria-selected=true]{background:var(--e-global-color-accent);color:#fff}
+.ez-js .ez-tabs>.e-con{border-top:0}
+.ez-js .ez-tabs>.e-con:not(.is-on),.ez-js .ez-tabs>.e-con>.elementor-widget-heading:first-child{display:none}
+.ez-js .ez-more:not(.open){display:none}
+.ez-js .ez-clip:not(.open){max-height:250px;overflow:hidden;position:relative}
+.ez-js .ez-clip:not(.open)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}
+.ez-js .ez-morebtn{display:inline-flex;align-self:flex-start;margin:14px 0 0;padding:10px 16px;border:1px solid var(--e-global-color-e2f0a08);border-radius:0;background:#fff;color:var(--e-global-color-accent);font:700 15px/1.6 var(--e-global-typography-text-font-family)}
+}
